@@ -1,1 +1,1 @@
-Welcome to the Project-1 wiki!
+**GRANDPA'S FLIP FLOP PROJECT 1: GUN SMOKE**
