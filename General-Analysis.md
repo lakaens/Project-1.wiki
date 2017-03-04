@@ -7,9 +7,16 @@ GunSmoke is an overhead scrolling shooter called shoot'em up too. In this type o
 There are similar games like GunSmoke like Commandos, Sunset Riders, The Lone Ranger, Gun Fighter.
 ((Market positioning))
 
-The technology used in the arcade machine to play this game is: Main CPU: Zilog Z80 4 Mhz, Sound CPU: Zilog Z80 3 Mhz, Sound Chips: (2x) Yamaha YM2203 1 Mhz.
+The technology used in the arcade machine to play this game is: 
+
+* Main CPU: Zilog Z80 4 Mhz. 
+
+* Sound CPU: Zilog Z80 3 Mhz. 
+
+* Sound Chips: (2x) Yamaha YM2203 1 Mhz.
 
 
 The original creators of this game is the enterprise Capcom that has a big pace in the industry of the videogames for titles like Street Fighter or Resident evil and other more.
 There were several versions of GunSmoke but the ones that most people have played were the 1985 arcade version and the 1988 NES version. 
+
 The NES version was comercialized in United States and in Europe in 1988 too.
