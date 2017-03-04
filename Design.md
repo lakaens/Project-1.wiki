@@ -63,43 +63,43 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 **Final Bosses**
 
-* Master:
+* Master: Appears at the end of Stage 1. Uses a rifle and shoots 3 followed bullets while we avoid the another shoots of the rest of gunmen, riflemen, and snipers, and some back-stabber. Has 3 squares of health in color red in the upper part of the screen.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/master.jpg)
 
-* Roy:
+* Roy: Appears at the end of stage 2. Use a couple of shurikens that throws against us, we'll must be focused because it moves fast, he will be helped by bombers, gunmen, riflemen and back-stabber. Has 4 squares of health. 
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/roy.jpg)
 
-* Ninja:
+* Ninja: Appears at the end of 3 stage. The attack tactic of that boss is similar to Roy, but is more difficult to hit, he throw the shurikens usually when jumps to the air. Has 4 squares of health.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/ninja.jpg)
 
-* Cutter:
+* Cutter: Appears at the end of 4 stage. Will attack with a boomerange that can move in different directions, but his speed is lower than the defeated bosses. Has 5 squares of health.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/cutter.jpg)
 
-* Pig Joe: 
+* Pig Joe: Appears at the end of 5 stage. Has 2 different attacks, the first consists in throw dynamite against us, and de second, more dangerous, throw firebolls with high speed. Has 6 squares of health.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/pig%20joe.jpg)
 
-* Wolf Chief:
+* Wolf Chief: Appears along different phases of 6 stage. Attack using a shot gun that shoot three bullets, will be helped by regular enemies. Has 4 squars of health. 
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/wolf%20chief.jpg)
 
-* Goldsmith:
+* Goldsmith: Appears at the end of 7 stage. Attack using a double rifle, and never stop his movement around te screen, will be helped by regular enemies. Has 4 squares of life.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/goldsmith.jpg)
 
-* Los Pubro:
+* Los Pubro: Appears at the end of 8 stage. Attack using  a double pistol but is not difficult beat him, he only moves to sides and not fast. Has 6 squares of health.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/los%20pubro.jpg)
 
-* Fat Man:
+* Fat Man: Appears at the end of 9 stage. Attack using a machine gun with high power and bullet speed, however his movement is simple.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/fat%20man.jpg)
 
-* Wingate Family:
+* Wingate Family: Appears at the end of 10 stage. Are 3 bosses against us, 2 brothers will shoot us while they moves fast form the sides of the screen and the big brother shoots us with a Gatling machine gun from the upper center of the screen. 
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/boss101.jpg)  ![](https://github.com/pinzon25/Projecte-1/blob/master/bos%20102.jpg)  ![]( https://github.com/pinzon25/Projecte-1/blob/master/boss%20103.jpg)
 
