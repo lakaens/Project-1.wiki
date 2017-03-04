@@ -42,19 +42,19 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/native%20gunmen.jpg)
 
-* Native Archers: Attack shooting arrows with a bow. Use square movement. Appears in stages 
+* Native Archers: Attack shooting arrows with a bow. Use square movement. Appears in stage 6.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/native%20archers.jpg)
 
-* Native Hatchet Thrower:
+* Native Hatchet Thrower: Use fast movements and throw hatchets form distance of 2 o 3 meters. Appears in stages 6.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/native%20hatcher%20thrower.jpg)
 
-* Native Elder:
+* Native Elder:  Attack shooting a rifle, and his movement consists in stop while shoot and walk forward or backward to avoid our bullets. Appears in stage 6.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/native%20elder.jpg)
 
-* Bull:
+* Bull: Attack when we are in front of him, will try to run over us. His movement is simple, only go forward. Appears in stages 3, 4 and 8.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/bull.jpg)
 
