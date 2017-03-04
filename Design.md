@@ -20,43 +20,43 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 * Gunmen : 
 
-![]( http://cdn.wikimg.net/strategywiki/images/e/e3/Gun.Smoke_ARC_enemy_gunman.png) ![](http://cdn.wikimg.net/strategywiki/images/d/d2/Gun.Smoke_ARC_enemy_gunman_B.png)
+![](https://github.com/pinzon25/Projecte-1/blob/master/gunmen.jpg)  ![](https://github.com/pinzon25/Projecte-1/blob/master/gunmen2.jpg)
 
 * Sniper:  
 
-![](http://cdn.wikimg.net/strategywiki/images/0/0d/Gun.Smoke_ARC_enemy_sniper.png) ![](http://cdn.wikimg.net/strategywiki/images/0/09/Gun.Smoke_ARC_enemy_native_sniper.png)
+![](https://github.com/pinzon25/Projecte-1/blob/master/sniper.jpg)  ![](https://github.com/pinzon25/Projecte-1/blob/master/sniper2.jpg)
 
 * Bomber: 
 
-![](http://cdn.wikimg.net/strategywiki/images/2/25/Gun.Smoke_ARC_enemy_bomber.png)
+![](https://github.com/pinzon25/Projecte-1/blob/master/bomber.jpg)
 
 * Riflemen:
 
-![](http://cdn.wikimg.net/strategywiki/images/3/33/Gun.Smoke_ARC_enemy_rifleman.png) ![](http://cdn.wikimg.net/strategywiki/images/3/39/Gun.Smoke_ARC_enemy_rifleman_B.png)
+![](https://github.com/pinzon25/Projecte-1/blob/master/rifleman.jpg)  ![](https://github.com/pinzon25/Projecte-1/blob/master/rifleman2.jpg)
 
 * Back-Stabber:
 
-![](http://cdn.wikimg.net/strategywiki/images/b/b1/Gun.Smoke_ARC_enemy_knifer.png)
+![](https://github.com/pinzon25/Projecte-1/blob/master/backstabber.jpg)
 
 * Native Gunmen:
 
-![](http://cdn.wikimg.net/strategywiki/images/d/d1/Gun.Smoke_ARC_enemy_native_gunman.png)
+![](https://github.com/pinzon25/Projecte-1/blob/master/native%20gunmen.jpg)
 
 * Native Archers:
 
-![](http://cdn.wikimg.net/strategywiki/images/f/f3/Gun.Smoke_ARC_enemy_native_bowman.png)
+![](https://github.com/pinzon25/Projecte-1/blob/master/native%20archers.jpg)
 
 * Native Hatchet Thrower:
 
-![](http://cdn.wikimg.net/strategywiki/images/d/de/Gun.Smoke_ARC_enemy_native_hatchet.png)
+![](https://github.com/pinzon25/Projecte-1/blob/master/native%20hatcher%20thrower.jpg)
 
 * Native Elder:
 
-![](http://cdn.wikimg.net/strategywiki/images/d/db/Gun.Smoke_ARC_enemy_native_elder.png)
+![](https://github.com/pinzon25/Projecte-1/blob/master/native%20elder.jpg)
 
 * Bull:
 
-![](http://cdn.wikimg.net/strategywiki/images/3/3a/Gun.Smoke_ARC_enemy_bull.png)
+![](https://github.com/pinzon25/Projecte-1/blob/master/bull.jpg)
 
 
 ***
