@@ -38,7 +38,7 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/backstabber.jpg)
 
-* Native Gunmen: Attack shooting a rifle. Appears in stages 
+* Native Gunmen: Attack shooting a rifle. Appears in stages 6.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/native%20gunmen.jpg)
 
