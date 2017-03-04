@@ -57,3 +57,20 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 * Bull:
 
 ![](http://cdn.wikimg.net/strategywiki/images/3/3a/Gun.Smoke_ARC_enemy_bull.png)
+
+
+***
+
+Final Bosses
+
+* Master:
+
+![](https://github.com/pinzon25/Projecte-1/blob/master/master.jpg)
+
+
+
+
+
+
+
+
