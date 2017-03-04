@@ -1,0 +1,1 @@
+GunSmoke is an overhead scrolling shooter called shoot'em up too. In this type of games the player have to kill the enemies and at the same time has to dodge their attacks to finally reach the level and, in some games, fight the final boss.
