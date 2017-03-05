@@ -2,7 +2,7 @@
 The game mood is based on the western movies of the mid 20th century, centering on a bounty hunter nomadic cowboy who fights against large numbers of enemies on his own and defeats the “bad guys”.  
 
 The levels have all different styles, though all but the last one share a sand looking part of the terrain, be it all the floor or only a narrow road, giving a different mood to each one of the levels but keeping that far west impression.
-As we move forward in the game the enemies grow stronger and the bosses are harder to beat. This is reflected in the art style. For example, in the first level we start in a little village, with the final boss being a simple bandit, and in the last level we start in a fortification with the objective to beat its boss.  
+As we move forward in the game the enemies grow stronger and the bosses are harder to beat. This is reflected in the art style. For example, in the first level we start in a little village, with the final boss being a simple bandit, and in the last level we start in a fortification with the objective to beat the final boss, the criminal with the highest bounty.  
 
 We can also see that as the player advances the maps gradually change to places that feel like entering the enemy territory. From the little village to the fortification, we also find a desert looking map, which could even be taking place around the village, a Native American settlement, a dangerous mountain and a river surrounded by grass.  
 
