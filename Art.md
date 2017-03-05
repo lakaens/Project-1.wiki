@@ -6,11 +6,11 @@ As we move forward in the game the enemies grow stronger and the bosses are hard
 
 We can also see that as the player advances the maps gradually change to places that feel like entering the enemy territory. From the little village to the fortification, we also find a desert looking map, which could even be taking place around the village, a Native American settlement, a dangerous mountain and a river surrounded by grass.  
 
-[Here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage1Map.html) you can find the map of level 1.  
+You can find the map of level 1 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage1Map.html).  
 
 As we move forward to level 2, we can clearly see ourselves in the middle of the desert, with no towns aroun. Fighting in the open, out of town, also gives a feeling like it's gonna be a rougher fight than before.  
 
-You can find the map of level 2 here. http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage2Map.html  
+You can find the map of level 2 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage2Map.html).   
 
 When we start the level 3 we clearly see an unfriendly environment, passing through a Native American village. Some tents and grass appear for the first time and the enemies also change, as the bandits we confronted before are not there anymore but some indians appear to fight us. This makes you feel even more uncomfortable since you don't know the abilities these enemies have and you feel like entering a dangerous zone.  
 
