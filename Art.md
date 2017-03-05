@@ -8,7 +8,7 @@ We can also see that as the player advances the maps gradually change to places 
 
 You can find the map of level 1 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage1Map.html).  
 
-As we move forward to level 2, we can clearly see ourselves in the middle of the desert, with no towns aroun. Fighting in the open, out of town, also gives a feeling like it's gonna be a rougher fight than before.  
+As we move forward to level 2, we can clearly see ourselves in the middle of the desert, with no towns around. Fighting in the open, out of town, also gives a feeling like it's gonna be a rougher fight than before.  
 
 You can find the map of level 2 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage2Map.html).   
 
