@@ -1,5 +1,5 @@
 ##ART STYLE
-We couldn't find any concept art of the game but we can clearly see that the game mood is based on the western movies of the mid 20th century, centering on a bounty hunter nomadic cowboy who fights against large numbers of enemies on his own and defeating the “bad guys”.  
+The game mood is based on the western movies of the mid 20th century, centering on a bounty hunter nomadic cowboy who fights against large numbers of enemies on his own and defeats the “bad guys”.  
 
 The levels have all different styles, though all but the last one share a sand looking part of the terrain, be it all the floor or only a narrow road, giving a different mood to each one of the levels but keeping that far west impression.
 As we move forward in the game the enemies grow stronger and the bosses are harder to beat. This is reflected in the art style. For example, in the first level we start in a little village, with the final boss being a simple bandit, and in the last level we start in a fortification with the objective to beat its boss.  
@@ -28,3 +28,5 @@ And finally, in the 6th level, we can clearly see a completely different environ
 This makes it feel the most hostile and unknown environment up until now, since we've never been in this kind of installations, but it gives the final boss a more powerful look being the one in charge in a place like that.  
 
 You can find the map of level 6 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage6Map.html).
+
+##SPRITES
