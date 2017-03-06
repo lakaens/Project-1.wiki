@@ -17,7 +17,7 @@ The playable character can find some power ups and items that help to advance in
  
 
 
-**Members**
+**Grandpa's Flip Flop Members**
 
 Albert Cayuela’s Github account and responsibility.
 
