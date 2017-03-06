@@ -21,25 +21,25 @@ The playable character can find some power ups and items that help to advance in
 
 **Grandpa's Flip Flop Members**
 
-Albert Cayuela’s Github account and responsibility.
+Albert Cayuela’s Responsibility and GitHub account.
 
 •	Management.
 
 •	Github: [AlbertCayuela](https://github.com/AlbertCayuela)
 
-Eric Navarro’s Github account and responsability.
+Eric Navarro's Responsibility and GitHub account.
 
 •	Q&A.
 
 •	Github: [lakaens](https://github.com/lakaens)
 
-Marc Tarrés Github account and responsibility.
+Marc Tarrés Responsibility and GitHub account.
 
 •	Code.
 
 •	Github: [MAtaur00](https://github.com/MAtaur00)
 
-Ricard Pinzon Github account and responsibility.
+Ricard Pinzon Responsibility and GitHub account.
 
 •	Art.
 
