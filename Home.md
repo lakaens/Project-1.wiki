@@ -27,7 +27,7 @@ Albert Cayuela’s Github account and responsibility.
 
 Eric Navarro’s Github account and responsability.
 
-•	UI.
+•	Q&A.
 
 •	Github: lakaens.
 
