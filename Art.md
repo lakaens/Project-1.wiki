@@ -8,25 +8,27 @@ We can also see that as the player advances the maps gradually change to places 
 
 You can find the map of level 1 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage1Map.html).  
 
-As we move forward to level 2, we can clearly see ourselves in the middle of the desert, with no towns around. Fighting in the open, out of town, also gives a feeling like it's gonna be a rougher fight than before.  
+As we move forward to level 2, we can see a train passing by our side with enemies on it. This map resembles the previous one. We can find some houses but only over the right side of the map, since the train rails are on the left side.
+Another difference we find with the previous map is that we can find some grass on the floor, but it was entirely covered by sand before.
 
-You can find the map of level 2 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage2Map.html).   
+You can find the map of level 2 [here]
 
-When we start the level 3 we clearly see an unfriendly environment, passing through a Native American village. Some tents and grass appear for the first time and the enemies also change, as the bandits we confronted before are not there anymore but some indians appear to fight us. This makes you feel even more uncomfortable since you don't know the abilities these enemies have and you feel like entering a dangerous zone.  
+When we start the level 3 we clearly see a change in the environment. The map is covered in grass and has a river in the middle. The player has to move from one shore to another crossing bridges.
+This gives a feeling like we're already out of "home" (where we start), so it feels more dangerous and hostile than before.
 
-You can find the map of level 3 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage3Map.html).  
+You can find the map of level 3 [here]
 
 The level 4 takes place in a mountain, leaving the desert zone we've played in up until now. Some of the old enemies appear again, with some new ones we never encountered before. This map is much simpler than the ones we've played, with no plants or grass, and this makes it an even colder environment, with only some mountain walls and rocks in the way.  
 
-You can find the map of level 4 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage4Map.html).   
+You can find the map of level 4 [here]
 
 The 5th level feels entirely different than before. It's not as hostile as the other maps were, with a lot of grass and green parts and river water parts, but it gives this feeling like you're far from “home” since it's not a desert anymore.  
 
-You can find the map of level 5 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage5Map.html).   
+You can find the map of level 5 [here]
 
 And finally, in the 6th level, we can clearly see a completely different environment than before. We're now inside a fortification. It has a lot of white color, being almost entirely white with the exception of some dark brown-red color, looking like sand or mud.
 This makes it feel the most hostile and unknown environment up until now, since we've never been in this kind of installations, but it gives the final boss a more powerful look being the one in charge in a place like that.  
 
-You can find the map of level 6 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage6Map.html).
+You can find the map of level 6 [here]
 
 ##SPRITES
