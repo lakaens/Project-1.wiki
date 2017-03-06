@@ -35,7 +35,7 @@ Marc Tarrés Github account and responsibility.
 
 •	Code.
 
-•	Github: MAtaur00.
+•	Github: [MAtaur00](https://github.com/MAtaur00)
 
 Ricard Pinzon Github account and responsibility.
 
