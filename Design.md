@@ -107,6 +107,18 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 **Items/Power-ups**
 
+Boots: That item is very useful because increases the move speed of billy, that allows us to avoid the bullets of the enemies, has acumulative effect. 
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_boots.jpg)
+
+Rifle: The rifle brings the utility to increase the fire distance of the pistols.
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_rifle.jpg)
+
+Bullets: Increase the bullet speed of billy's pistol.
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_bullets.jpg)
+
 
 
 
