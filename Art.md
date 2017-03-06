@@ -26,8 +26,12 @@ The 5th level brings us to another village, but this time all the houses are des
 
 You can find the map of level 5 [here]
 
-
+For the 6th level we enter a Native American territory. We find some walls made of wood, leaving only a narrow path to pass through. This and the addition of new enemies pile up for a new hostile environment.
+The new enemies are all designed as Native Americans and as we move forward we even see two villages, with tents in them.
+This all raises the sensation of being in the western movies with American Indians as enemies.
 
 You can find the map of level 6 [here]
+
+
 
 ##SPRITES
