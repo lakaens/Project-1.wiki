@@ -29,7 +29,7 @@ Eric Navarro’s Github account and responsability.
 
 •	Q&A.
 
-•	Github: lakaens.
+•	Github: [lakaens](https://github.com/lakaens)
 
 Marc Tarrés Github account and responsibility.
 
