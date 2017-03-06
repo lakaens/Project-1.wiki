@@ -37,3 +37,5 @@ The original creators of this game is Capcom, founded in 1979, that is a Japanes
 There were several versions of GunSmoke but the ones that most people have played were the 1985 arcade version and the 1988 NES version. 
 
 The NES version was comercialized in United States and in Europe in 1988 too.
+
+![Nes version](https://github.com/lakaens/Project-1/blob/master/Nes.jpg)
