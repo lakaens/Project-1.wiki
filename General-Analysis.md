@@ -31,7 +31,9 @@ The technology used in the arcade machine to play this game is:
 ![Arcade Machine](https://github.com/lakaens/Project-1/blob/master/Arcade%20machine%20gunsmoke.jpg)
 
 
-The original creators of this game is the enterprise Capcom that has a big pace in the industry of the videogames for titles like Street Fighter or Resident evil and other more.
+The original creators of this game is Capcom, founded in 1979, that is a Japanese video game publisher and developer that has a big place in the industry of videogames for titles like Street Fighter or Resident evil and other more.
+
+
 There were several versions of GunSmoke but the ones that most people have played were the 1985 arcade version and the 1988 NES version. 
 
 The NES version was comercialized in United States and in Europe in 1988 too.
