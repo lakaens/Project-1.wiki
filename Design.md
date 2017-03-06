@@ -166,7 +166,7 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ***
 
-### Gameplay
+## Gameplay
 
 The player basically moves Billy with a joystick and shoot due 3 bottoms, the shoots can be done in 3 diferent directions, in Time zone of eleven, twelve and one o'clock in the clockwise direction. In the game you can find different power-ups, that can help or hurt you, you'll find it inside the barrels if you shoot it. 
 
@@ -178,7 +178,7 @@ An interesting bug that we can found, is in stage 2, when fight against Roy Knif
 
 ![](https://github.com/lakaens/Project-1/blob/master/infinite%20bug.jpg)
 
-### Controls
+## Controls
 
 
 
