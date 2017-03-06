@@ -103,8 +103,11 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/boss101.jpg)  ![](https://github.com/pinzon25/Projecte-1/blob/master/bos%20102.jpg)  ![]( https://github.com/pinzon25/Projecte-1/blob/master/boss%20103.jpg)
 
-
 ***
+
+**Items/Power-ups**
+
+
 
 
 
