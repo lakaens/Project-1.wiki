@@ -1,12 +1,12 @@
 ***
 
-**Narrative Structure**
+## Narrative Structure
 
 
 The main plot is: “Controlling a Sheriff called Billy in the Wild West while you have to make your way through hostile enemies of each level. Shooting barrels reveals power-ups such as boots, rifles and bullets. Each level has a weapon specialist end boss, like winchester, knives, darts and boomerangs”.
 So Gun.Smoke is a game that involve the player into the skin of a cowboy that has to find and catch 13 dangerous criminals that endanger the wild west.
 
-**Level analysis**
+## Level analysis
 
 -All the enemies and items has been studied form level 1 to level 10.
 
@@ -14,7 +14,7 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ***
 
-**Enemies**
+## Enemies
 
 
 
@@ -61,7 +61,7 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ***
 
-**Final Bosses**
+## Final Bosses
 
 * Master: Appears at the end of Stage 1. Uses a rifle and shoots 3 followed bullets while we avoid the another shoots of the rest of gunmen, riflemen, and snipers, and some back-stabber. Has 3 squares of health in color red in the upper part of the screen.
 
@@ -105,7 +105,7 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ***
 
-**Items/Power-ups**
+## Items/Power-ups
 
 * Boots: That item is very useful because increases the move speed of billy, that allows us to avoid the bullets of the enemies, has acumulative effect.         
 
@@ -166,7 +166,7 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ***
 
-**Gameplay**
+### Gameplay
 
 The player basically moves Billy with a joystick and shoot due 3 bottoms, the shoots can be done in 3 diferent directions, in Time zone of eleven, twelve and one o'clock in the clockwise direction. In the game you can find different power-ups, that can help or hurt you, you'll find it inside the barrels if you shoot it. 
 
@@ -178,7 +178,7 @@ An interesting bug that we can found, is in stage 2, when fight against Roy Knif
 
 ![](https://github.com/lakaens/Project-1/blob/master/infinite%20bug.jpg)
 
-## Controls
+###  Controls
 
 
 
