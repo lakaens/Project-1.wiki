@@ -172,6 +172,8 @@ The player basically moves Billy with a joystick and shoot due 3 bottoms, the sh
 
 In general, the difficult of the game is High, because you'll see a lot of enemies in screen shooting you at the same time, it's difficult distinguish between your bullets of the enemy bullets. The stages in general ar long and you will be advancing always until arrive to the final boss, in that phase, the stage will stop the advance. 
 
+![](https://github.com/lakaens/Project-1/blob/master/difficult%20stage.png)
+
 
 
 
