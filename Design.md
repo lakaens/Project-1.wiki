@@ -155,7 +155,7 @@ Cow: Collect 20,000 points at instant.
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_cow.jpg)
 
-Yashicki: Symbol of Capcom tradeMark, gets 1 extra life.
+Yashichi: Symbol of Capcom tradeMark, gets 1 extra life.
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_yashichi.jpg)
 
