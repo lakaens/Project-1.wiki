@@ -181,6 +181,8 @@ An interesting bug that we can found, is in stage 2, when fight against Roy Knif
 ## Controls
 
 
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke%20arcade%20controls.png)
+
 
 
 
