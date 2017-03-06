@@ -176,6 +176,8 @@ In general, the difficult of the game is High, because you'll see a lot of enemi
 
 An interesting bug that we can found, is in stage 2, when fight against Roy Knife. When finally kills Roy, and you go in horse, walk over his corpse. Amazingly, Roy will rise from the death converted in a zombie, you won't could kill him. It's a infinite loop that exists in the game.
 
+![](https://github.com/lakaens/Project-1/blob/master/infinite%20bug.jpg)
+
 
 
 
