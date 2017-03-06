@@ -1,6 +1,6 @@
 GunSmoke is an overhead scrolling shooter called shoot'em up too. In this type of games the player have to kill the enemies and at the same time has to dodge their attacks to finally reach the level and, in some games, fight the final boss.
 
-![Genre](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiq9rPuoL3SAhWFWxoKHaxkDZIQjRwIBw&url=http%3A%2F%2Fstrategywiki.org%2Fwiki%2FGun.Smoke_(NES)%2FRounds_1_-_6&psig=AFQjCNH2CvbmptjYlnZ-I3-tarQXpyhYMQ&ust=1488730876979893)
+
 
 
 
