@@ -23,7 +23,7 @@ Albert Cayuela’s Github account and responsibility.
 
 •	Management.
 
-•	Github: AlbertCayuela.
+•	Github: [AlbertCayuela](https://github.com/AlbertCayuela)
 
 Eric Navarro’s Github account and responsability.
 
