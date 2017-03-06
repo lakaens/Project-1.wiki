@@ -119,6 +119,51 @@ Bullets: Increase the bullet speed of billy's pistol.
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_bullets.jpg)
 
+Horse: The horse allows Billy to ride it and pretect him from 3 shots. 
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_horse.jpg)
+
+POW: That item has the function of instantly knock any regular enemy on the screen. 
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_POW%20(1).jpg)
+
+Cattle Skull: That item reduce by one all the power/ups that billy owns.
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_skull.jpg)
+
+Flask: Get 1000 bonus points at instant.
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_flask.jpg)
+
+Bottle: Get 1000 points at instant.
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_bottle.jpg)
+
+Bag: Get 1000 points at instant. 
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_bag.jpg)
+
+Star: Collect 10.000 points at instant.
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_star.jpg)
+
+Dragonfly: Collect 10.000 points at instant. Remains in the ground.
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_dragonfly.jpg)
+
+Cow: Collect 20,000 points at instant. 
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_cow.jpg)
+
+Yashicki: Symbol of Capcom tradeMark, gets 1 extra life.
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_yashichi.jpg)
+
+Moving Dragonfly: Will fly across the top portion of the screen, if we shoot it, will get 10,000 points at instant.
+
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_dragonfly2.jpg)
+
+
 
 
 
