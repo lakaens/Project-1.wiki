@@ -22,12 +22,11 @@ The fourth level changes the environment again, as we find ourselves in some kin
 
 You can find the map of level 4 [here]
 
-The 5th level feels entirely different than before. It's not as hostile as the other maps were, with a lot of grass and green parts and river water parts, but it gives this feeling like you're far from “home” since it's not a desert anymore.  
+The 5th level brings us to another village, but this time all the houses are destroyed, as if that had been some kind of battlefield. This map feels much more hostile than the ones we've played before because of this fact. 
 
 You can find the map of level 5 [here]
 
-And finally, in the 6th level, we can clearly see a completely different environment than before. We're now inside a fortification. It has a lot of white color, being almost entirely white with the exception of some dark brown-red color, looking like sand or mud.
-This makes it feel the most hostile and unknown environment up until now, since we've never been in this kind of installations, but it gives the final boss a more powerful look being the one in charge in a place like that.  
+
 
 You can find the map of level 6 [here]
 
