@@ -41,4 +41,4 @@ Ricard Pinzon Github account and responsibility.
 
 •	Art.
 
-•	Github: pinzon25.
+•	Github: [pinzon25](https://github.com/pinzon25)
