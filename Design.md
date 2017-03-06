@@ -22,7 +22,7 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/gunmen.jpg)  ![](https://github.com/pinzon25/Projecte-1/blob/master/gunmen2.jpg)
 
-* Sniper: Shoot form the windows of the buildings and the inside of the shelter tent, always scoping us. Appears in stages 1, 2, 3, 5, 6, 9.
+* Sniper: Shoot from the windows of the buildings and the inside of the shelter tent, always scoping us. Appears in stages 1, 2, 3, 5, 6, 9.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/sniper.jpg)  ![](https://github.com/pinzon25/Projecte-1/blob/master/sniper2.jpg)
 
