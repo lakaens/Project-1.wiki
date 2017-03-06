@@ -95,11 +95,11 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/los%20pubro.jpg)
 
-* Fat Man: Appears at the end of 9 stage. Attack using a machine gun with high power and bullet speed, however his movement is simple.
+* Fat Man: Appears at the end of 9 stage. Attack using a machine gun with high power and bullet speed, however his movement is simple. Has 4 squares of health.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/fat%20man.jpg)
 
-* Wingate Family: Appears at the end of 10 stage. Are 3 bosses against us, 2 brothers will shoot us while they moves fast form the sides of the screen and the big brother shoots us with a Gatling machine gun from the upper center of the screen. 
+* Wingate Family: Appears at the end of 10 stage. Are 3 bosses against us, 2 brothers will shoot us while they moves fast form the sides of the screen and the big brother shoots us with a Gatling machine gun from the upper center of the screen. Have 4 squares of health.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/boss101.jpg)  ![](https://github.com/pinzon25/Projecte-1/blob/master/bos%20102.jpg)  ![]( https://github.com/pinzon25/Projecte-1/blob/master/boss%20103.jpg)
 
