@@ -1,5 +1,5 @@
 ##ART STYLE
-The game mood is based on the western movies of the mid 20th century, centering on a bounty hunter nomadic cowboy who fights against large numbers of enemies on his own and defeats the “bad guys”.  
+The game mood is based on the western movies of the mid 20th century, centering on a cowboy, a Sheriff who fights against large numbers of enemies on his own and defeats the “bad guys”, the Wanted outlaws.  
 
 The levels have all different styles, though all but the last one share a sand looking part of the terrain, be it all the floor or only a narrow road, giving a different mood to each one of the levels but keeping that far west impression.
 As we move forward in the game the enemies grow stronger and the bosses are harder to beat. This is reflected in the art style. For example, in the first level we start in a little village, with the final boss being a simple bandit, and in the last level we start in a fortification with the objective to beat the final boss, the criminal with the highest bounty.  
@@ -14,11 +14,11 @@ Another difference we find with the previous map is that we can find some grass 
 You can find the map of level 2 [here]
 
 When we start the level 3 we clearly see a change in the environment. The map is covered in grass and has a river in the middle. The player has to move from one shore to another crossing bridges.
-This gives a feeling like we're already out of "home" (where we start), so it feels more dangerous and hostile than before.
+This gives a feeling like we're already out of "home", so it feels more dangerous and hostile than before.
 
 You can find the map of level 3 [here]
 
-The level 4 takes place in a mountain, leaving the desert zone we've played in up until now. Some of the old enemies appear again, with some new ones we never encountered before. This map is much simpler than the ones we've played, with no plants or grass, and this makes it an even colder environment, with only some mountain walls and rocks in the way.  
+The fourth level changes the environment again, as we find ourselves in some kind of valley, with mountains at both sides of the road. Walking this path that feels narrower than the previous maps at some points gives us an extra amount of an uncomfortable feeling.
 
 You can find the map of level 4 [here]
 
