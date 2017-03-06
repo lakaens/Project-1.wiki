@@ -164,10 +164,9 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_dragonfly2.jpg)
 
-
 ***
 
-
+**Gameplay**
 
 
 
