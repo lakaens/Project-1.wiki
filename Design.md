@@ -168,7 +168,11 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 **Gameplay**
 
-The player basically moves Billy with a joystick and shoot due 3 bottoms, the shoots can be done in 3 diferent directions, in Time zone of eleven, twelve and one o'clock in the clockwise direction. In the game You can find different power-ups, that can help or hurt you, you'll find it inside the barrels if you shoot it. 
+The player basically moves Billy with a joystick and shoot due 3 bottoms, the shoots can be done in 3 diferent directions, in Time zone of eleven, twelve and one o'clock in the clockwise direction. In the game you can find different power-ups, that can help or hurt you, you'll find it inside the barrels if you shoot it. 
+
+In general, the difficult of the game is High, because you'll see a lot of enemies in screen shooting you at the same time, it's difficult distinguish between your bullets of the enemy bullets. The stages in general ar long and you will be advancing always until arrive to the final boss, in that phase, the stage will stop the advance. 
+
+
 
 
 
