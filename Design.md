@@ -131,35 +131,35 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_skull.jpg)
 
-* Flask: Get 1000 bonus points at instant.
+* Flask: Get 1000 bonus points instantly toughing it.
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_flask.jpg)
 
-* Bottle: Get 1000 points at instant.
+* Bottle: Get 1000 bonus points instantly toughing it.
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_bottle.jpg)
 
-* Bag: Get 1000 points at instant. 
+* Bag: Get 1000 bonus points instantly toughing it. 
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_bag.jpg)
 
-* Star: Collect 10.000 points at instant.
+* Star: Collect 10,000 bonus points instantly toughing it.
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_star.jpg)
 
-* Dragonfly: Collect 10.000 points at instant. Remains in the ground.
+* Dragonfly: Collect 10,000 bonus points instantly toughing it. Remains in the ground.
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_dragonfly.jpg)
 
-* Cow: Collect 20,000 points at instant. 
+* Cow: Collect 20,000 bonus points instantly toughing it. 
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_cow.jpg)
 
-* Yashichi: Symbol of Capcom tradeMark, gets 1 extra life.
+* Yashichi: Symbol of Capcom tradeMark, gets 1 extra life instantly toughing it.
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_yashichi.jpg)
 
-* Moving Dragonfly: Will fly across the top portion of the screen, if we shoot it, will get 10,000 points at instant.
+* Moving Dragonfly: Will fly across the top portion of the screen, if we shoot it, will get 10,000 bonus points instantly toughing it.
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_dragonfly2.jpg)
 
