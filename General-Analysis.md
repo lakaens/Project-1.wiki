@@ -17,7 +17,6 @@ There are similar games like GunSmoke like Commandos, The Lone Ranger, Gun Fight
 (photo of Gun Fighter)
 
 
-((Market positioning))
 
 The technology used in the arcade machine to play this game is: 
 
