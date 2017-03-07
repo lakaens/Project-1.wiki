@@ -180,7 +180,10 @@ An interesting bug that we can found, is in stage 2, when fight against Roy Knif
 
 ## Controls
 
-![](https://github.com/lakaens/Project-1/blob/master/DSC00154.JPG)
+The controls are not dificult, to move the character you have to use the joystick, to shoot you have 3 bottoms: 
+-The left botom shoot to eleven o'clock in clockwise direction.
+-The central bottom shoot forward.
+The right bottom shoot at one o'clock in clockwise direction.   ![](https://github.com/lakaens/Project-1/blob/master/DSC00154.JPG)
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke%20arcade%20controls.png)    
 
