@@ -51,3 +51,4 @@ REFERENCES
 Resolution Info: http://www.arcade-museum.com/game_detail.php?game_id=8042
 
 General Info: http://arcadeclassics.net/80s-game-videos/gun-smoke/
+https://en.wikipedia.org/wiki/Gun.Smoke
