@@ -185,8 +185,7 @@ The controls are not dificult, to move the character you have to use the joystic
 -The central bottom shoot forward.
 -The right bottom shoot at one o'clock in clockwise direction.   
 
-
-                          ![](https://github.com/lakaens/Project-1/blob/master/DSC00154.JPG)
+![](https://github.com/lakaens/Project-1/blob/master/DSC00154.JPG)
 
 
 
