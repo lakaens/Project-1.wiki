@@ -3,8 +3,8 @@
 ## Narrative Structure
 
 
-The main plot is: “Controlling a Sheriff called Billy in the Wild West while you have to make your way through hostile enemies of each level. Shooting barrels reveals power-ups such as boots, rifles and bullets. Each level has a weapon specialist end boss, like winchester, knives, darts and boomerangs”.
-So Gun.Smoke is a game that involve the player into the skin of a cowboy that has to find and catch 13 dangerous criminals that endanger the wild west.
+The main plot is: “Controlling a Sheriff called Billy in the Wild West, you have to make your way through hostile enemies of each level. Shooting barrels reveals power-ups such as boots, rifles and bullets. Each level has a weapon specialist end boss, like winchester, knives, darts and boomerangs”.
+So Gun.Smoke is a game that involve the player into the skin of a sheriff that has to find and catch 13 dangerous criminals that endanger the wild west.
 
 ## Level analysis
 
