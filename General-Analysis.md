@@ -43,3 +43,11 @@ There were several versions of GunSmoke but the ones that most people have playe
 The NES version was comercialized in United States and in Europe in 1988 too.
 
 ![Nes version](https://github.com/lakaens/Project-1/blob/master/Nes.jpg)
+
+
+
+REFERENCES
+
+Resolution Info: http://www.arcade-museum.com/game_detail.php?game_id=8042
+
+General Info: http://arcadeclassics.net/80s-game-videos/gun-smoke/
