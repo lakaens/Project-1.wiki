@@ -176,7 +176,9 @@ The mechanics of the enemies are so similar, they will move in different directi
 
 A good strategy to avoid the enemy bullets is keep calm and get the boots, that allows you move faster and make forward-Backward moves, it can be done in diagonals.
 
-Make cross trajectories and another geometric forms are another tricks that can make your life longer.
+Make cross trajectories and another geometric forms while you are moving are another tricks to avoid the bullets or projectiles and can make your life longer.
+
+Be focused in use absolutely all the screen to move your character.
 
 ![](https://github.com/lakaens/Project-1/blob/master/difficult%20stage.png)
 
