@@ -172,6 +172,12 @@ The player basically moves Billy with a joystick and shoot due 3 bottoms, the sh
 
 In general, the difficult of the game is High, because you'll see a lot of enemies in screen shooting you at the same time, it's difficult distinguish between your bullets of the enemy bullets. The stages in general ar long and you will be advancing always until arrive to the final boss, in that phase, the stage will stop the advance. 
 
+The mechanics of the enemies are so similar, they will move in different direction of your character to avoid de bullets, and the bosses mechanics are similar too. The bosses will jump or will be always moving.
+
+A good strategy to avoid the enemy bullets is keep calm and get the boots, that allows you move faster and make forward-Backward moves, it can be done in diagonals.
+
+Make cross trajectories and another geometric forms are another tricks that can make your life longer.
+
 ![](https://github.com/lakaens/Project-1/blob/master/difficult%20stage.png)
 
 An interesting bug that we can found, is in stage 2, when fight against Roy Knife. When finally kills Roy, and you are riding the horse, walk over his corpse. The horse will die, but amazingly, Roy will rise from the death converted in a zombie, you won't be able kill him never. It's a infinite loop that exists in the game.
