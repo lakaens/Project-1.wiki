@@ -190,7 +190,9 @@ The controls are not dificult, to move the character you have to use the joystic
 
 ![](https://github.com/lakaens/Project-1/blob/master/DSC00154.JPG)
 
+In addition, you can shoot in 2 directions at same time if you push the 2 selected bottoms, however, the fire rate won't be the same.
 
+In that picture you can se the diferent combinations of shooting.
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke%20arcade%20controls.png)    
 
