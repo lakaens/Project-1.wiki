@@ -215,7 +215,7 @@ General information --> [https://en.wikipedia.org/wiki/Gun.Smoke](https://en.wik
 
 Sinopsis --> [https://www.arcade-museum.com/game_detail.php?game_id=8042](https://www.arcade-museum.com/game_detail.php?game_id=8042)
 
-Full Gameplay --> [https://www.youtube.com/watch?v=xTM7Ovd1Mh8](https://www.youtube.com/watch?v=xTM7Ovd1Mh8)
+Full Gameplay uploaded by Were1974 youtube user --> [https://www.youtube.com/watch?v=xTM7Ovd1Mh8](https://www.youtube.com/watch?v=xTM7Ovd1Mh8)
 
 Enemies and items --> [http://strategywiki.org/wiki/Gun.Smoke/Getting_Started](http://strategywiki.org/wiki/Gun.Smoke/Getting_Started)
 
