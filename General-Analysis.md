@@ -26,6 +26,7 @@ The technology used in the arcade machine to play this game is:
 
 * Sound Chips: (2x) Yamaha YM2203 1 Mhz.
 
+![Resolution](https://github.com/lakaens/Project-1/blob/master/resolution.jpg)
 
 
 
