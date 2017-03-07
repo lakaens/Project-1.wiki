@@ -168,7 +168,9 @@ So Gun.Smoke is a game that involve the player into the skin of a sheriff that h
 
 ## Gameplay
 
-The player basically moves Billy with a joystick and shoot due 3 bottoms, the shoots can be done in 3 diferent directions, in Time zone of eleven, twelve and one o'clock in the clockwise direction. In the game you can find different power-ups, that can help or hurt you, you'll find it inside the barrels if you shoot it. In addition you can play Gun.Smoke with  a friend or another person in the same machine, because the game can be played for 2 players in cooperative.
+The player basically moves Billy with a joystick and shoot due 3 bottoms, the shoots can be done in 3 diferent directions, in Time zone of eleven, twelve and one o'clock in the clockwise direction. In the game you can find different power-ups, that can help or hurt you, you'll find it inside the barrels if you shoot it. 
+
+In addition you can play Gun.Smoke with  a friend or another person in the same machine, because the game can be played for 2 players in cooperative.
 
 In general, the difficult of the game is High, because you'll see a lot of enemies in screen shooting you at the same time, it's difficult distinguish between your bullets of the enemy bullets. The stages in general ar long and you will be advancing always until arrive to the final boss, in that phase, the stage will stop the advance. 
 
@@ -196,13 +198,20 @@ The controls are not dificult, to move the character you have to use the joystic
 
 -The right bottom shoot at one o'clock in clockwise direction.   
 
+That controls ar equal for the second player too.
+
 ![](https://github.com/lakaens/Project-1/blob/master/DSC00154.JPG)
 
 In addition, you can shoot in 2 directions at same time if you push the 2 selected bottoms, however, the fire rate won't be the same.
 
 In that picture you can se the diferent combinations of shooting.
 
-![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke%20arcade%20controls.png)    
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke%20arcade%20controls.png)   
+
+
+### References:
+
+ 
 
 
 
