@@ -1,5 +1,5 @@
 ##ART STYLE
-The game mood is based on the western movies of the mid 20th century, centering on a cowboy, a Sheriff who fights against large numbers of enemies on his own and defeats the “bad guys”, the Wanted outlaws.  
+We couldn't find any concept art for the game, but we can see the mood is based on the western movies of the mid 20th century, centering on a cowboy, a Sheriff who fights against large numbers of enemies on his own and defeats the “bad guys”, the Wanted outlaws.  
 
 The tile sets and art style of all the levels are similar, as the maps are usually covered by sand, and sometimes by grass, but the environment keeps changing so they have different moods.
 
