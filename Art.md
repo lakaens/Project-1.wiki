@@ -1,24 +1,24 @@
 ##ART STYLE
 The game mood is based on the western movies of the mid 20th century, centering on a cowboy, a Sheriff who fights against large numbers of enemies on his own and defeats the “bad guys”, the Wanted outlaws.  
 
-The levels have all different styles, though all but the last one share a sand looking part of the terrain, be it all the floor or only a narrow road, giving a different mood to each one of the levels but keeping that far west impression.
-As we move forward in the game the enemies grow stronger and the bosses are harder to beat. This is reflected in the art style. For example, in the first level we start in a little village, with the final boss being a simple bandit, and in the last level we start in a fortification with the objective to beat the final boss, the criminal with the highest bounty.  
+The tile sets and art style of all the levels are similar, as the maps are usually covered by sand, and sometimes by grass, but the environment keeps changing so they have different moods.
 
-We can also see that as the player advances the maps gradually change to places that feel like entering the enemy territory. From the little village to the fortification, we also find a desert looking map, which could even be taking place around the village, a Native American settlement, a dangerous mountain and a river surrounded by grass.  
+The art style is affected by the plot. All the sand, the mountain parts and the rocks we find in our way are important to make it look like a western environment, but as we keep advancing and getting away from the home town the maps keep changing so it feels like we're passing through a lot of different places and being in different enemy territories.
 
-You can find the map of level 1 [here](http://www.nesmaps.com/maps/GunSmoke/GunSmokeStage1Map.html).  
+The first level brings us to the home town of the sheriff that will be the main charcater of this game. It has a light brown colored sand covering the terrain and houses made of wood all the way til the end.
+
+You can find the map of level 1 [here]
 
 As we move forward to level 2, we can see a train passing by our side with enemies on it. This map resembles the previous one. We can find some houses but only over the right side of the map, since the train rails are on the left side.
 Another difference we find with the previous map is that we can find some grass on the floor, but it was entirely covered by sand before.
 
 You can find the map of level 2 [here]
 
-When we start the level 3 we clearly see a change in the environment. The map is covered in grass and has a river in the middle. The player has to move from one shore to another crossing bridges.
-This gives a feeling like we're already out of "home", so it feels more dangerous and hostile than before.
+When we start the level 3 we clearly see a change in the environment. The map is covered by grass and has a river in the middle. Brighter colors take dominance in the picture, so the feeling of danger is lowered a bit because of this fact, but it also gives a feeling like we're getting away from our "home2, so it still feels dangerous and hostile.
 
 You can find the map of level 3 [here]
 
-The fourth level changes the environment again, as we find ourselves in some kind of valley, with mountains at both sides of the road. Walking this path that feels narrower than the previous maps at some points gives us an extra amount of an uncomfortable feeling.
+The fourth level changes the environment again, as we find ourselves in some kind of valley, with mountains at both sides of the road. Walking this path that feels narrower than the previous maps at some points and darker colors being dominant again give us an extra amount of an uncomfortable feeling.
 
 You can find the map of level 4 [here]
 
@@ -32,6 +32,22 @@ This all raises the sensation of being in the western movies with American India
 
 You can find the map of level 6 [here]
 
+Looking at the 7th level we can see that it keeps the same dark brown color the levels we played had. This keeps the feeling of being in a dangerous zone, as the path it's also narrowed at some points.
 
+You can find the map of level 7 [here]
+
+At the 8th level the environment changes again, as the whole map is covered by grass except for a sand road in the middle of it and a couple of river shores we find in the way.
+The tile set in this level has the same brightness the previous levels had.
+
+You can find the map of level 8 [here]
+
+The environment for the 9th level changes one more time, this time bringing us to another destroyed village, just like level 5. The main difference is found in the fact that the 5th level had a river of light blue, but not this time. Because of this, the tile set of the level is darker than before so it feels like being in a more dangerous zone.
+
+You can find the map of level 9 [here]
+
+Finally, the 10th level is covered by grass and has a river in the middle, with the shores being the only sand-looking parts of it. However, the tile set is very similar to the levels we have already played in.
+This map is the only one that has a river from the beggining til the very end, so it helps setting a different mood for the final round.
+
+You can find the map of level 10 [here]
 
 ##SPRITES
