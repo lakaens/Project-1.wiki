@@ -40,7 +40,7 @@ So Gun.Smoke is a game that involve the player into the skin of a sheriff that h
 
 * Native Gunmen: Attack shooting a rifle. Appears in stage 6.
 
-![](https://github.com/lakaens/Project-1/blob/master/rifleman%20stage%206.jpg)
+![](https://github.com/lakaens/Project-1/blob/master/rifleman%20stage%206.jpg)  ![](https://github.com/lakaens/Project-1/blob/master/native%20rifleman.jpg)
 
 * Native Archers: Attack shooting arrows with a bow. Use square movement. Appears in stage 6.
 
