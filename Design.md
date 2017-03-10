@@ -105,6 +105,10 @@ So Gun.Smoke is a game that involve the player into the skin of a sheriff that h
 
 ## Items/Power-ups
 
+* Barrel: That is the main item, if billy destroy it, we'll find power-ups like boots, rifle, bullets, horse, etc etc.
+
+![](https://github.com/lakaens/Project-1/blob/master/barrel.jpg)
+
 * Boots: That item is very useful because increases the move speed of billy, that allows us to avoid the bullets of the enemies, has acumulative effect.         
 
 ![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_boots.jpg)
@@ -119,8 +123,7 @@ So Gun.Smoke is a game that involve the player into the skin of a sheriff that h
 
 * Horse: The horse allows Billy to ride it and pretect him from 3 shots.    
 
-![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_horse.jpg)
-
+![](https://github.com/lakaens/Project-1/blob/master/Gun.Smoke_ARC_horse.jpg)  ![](https://github.com/lakaens/Project-1/blob/master/billyhorse.jpg)
 
 * POW: That item has the function of instantly knock any regular enemy on the screen.   
 
