@@ -38,7 +38,7 @@ So Gun.Smoke is a game that involve the player into the skin of a sheriff that h
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/backstabber.jpg)
 
-* Native Gunmen: Attack shooting a rifle. Appears in stages 6.
+* Native Gunmen: Attack shooting a rifle. Appears in stage 6.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/native%20gunmen.jpg)
 
@@ -46,7 +46,7 @@ So Gun.Smoke is a game that involve the player into the skin of a sheriff that h
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/native%20archers.jpg)
 
-* Native Hatchet Thrower: Use fast movements and throw hatchets form distance of 2 o 3 meters. Appears in stages 6.
+* Native Hatchet Thrower: Use fast movements and throw hatchets form distance of 2 o 3 meters. Appears in stage 6.
 
 ![](https://github.com/pinzon25/Projecte-1/blob/master/native%20hatcher%20thrower.jpg)
 
