@@ -20,23 +20,23 @@ So Gun.Smoke is a game that involve the player into the skin of a sheriff that h
 
 * Gunmen : Enemy standard, appears in all stages and his movement is doing square diagonals. Shoot a only standard gun.
 
-![](https://github.com/pinzon25/Projecte-1/blob/master/gunmen.jpg)  ![](https://github.com/pinzon25/Projecte-1/blob/master/gunmen2.jpg)
+![](https://github.com/lakaens/Project-1/blob/master/Flipflops_Black_White_Art_Coloring_Book.jpg)  ![](https://github.com/lakaens/Project-1/blob/master/enemies.jpg)
 
 * Sniper: Shoot from the windows of the buildings and the inside of the shelter tent, always scoping us. Appears in stages 1, 2, 3, 5, 6, 9.
 
-![](https://github.com/pinzon25/Projecte-1/blob/master/sniper.jpg)  ![](https://github.com/pinzon25/Projecte-1/blob/master/sniper2.jpg)
+![](https://github.com/lakaens/Project-1/blob/master/shooter.jpg)  ![](https://github.com/lakaens/Project-1/blob/master/native%20shooter.jpg)
 
 * Bomber: Throw explosives against us. Her movement is doing parallel diagonals. Appears in all stages.
 
-![](https://github.com/pinzon25/Projecte-1/blob/master/bomber.jpg)
+![](https://github.com/lakaens/Project-1/blob/master/bomber%20man.jpg)
 
 * Riflemen: Use a rifle and shoot 3 followed bullets. His movement is doing diagonals. The riflemen blue shoot bullets with higher caliber. Appears in stages 1, 2, 3, 5, 6, 7, 8, 9, 10. 
 
-![](https://github.com/pinzon25/Projecte-1/blob/master/rifleman.jpg)  ![](https://github.com/pinzon25/Projecte-1/blob/master/rifleman2.jpg)
+![](https://github.com/lakaens/Project-1/blob/master/rifleman.jpg) ![](https://github.com/lakaens/Project-1/blob/master/rifleman2.jpg)
 
 * Back-Stabber: Jump from the high of the buildings and attack with 2 Knives. Appears in stages 1, 2, 3, 4, 5, 7, 8, 9.
 
-![](https://github.com/pinzon25/Projecte-1/blob/master/backstabber.jpg)
+![](https://github.com/lakaens/Project-1/blob/master/bbarber%20stack.jpg)
 
 * Native Gunmen: Attack shooting a rifle. Appears in stage 6.
 
