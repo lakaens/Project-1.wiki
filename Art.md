@@ -51,3 +51,5 @@ This map is the only one that has a river from the beggining til the very end, s
 You can find the map of level 10 [here]
 
 ##SPRITES
+
+To get the sprites we used SpriteTracer. You can find them all [here](https://github.com/lakaens/Project-1/tree/master/SPRITES)
