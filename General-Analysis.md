@@ -1,4 +1,4 @@
-GunSmoke is an overhead scrolling shooter called shoot'em up too. In this type of games the player have to kill the enemies and at the same time has to dodge their attacks to finally reach the level and, in some games, fight the final boss.
+GunSmoke is an overhead scrolling shooter called shoot'em up too. In this type of games the player has to kill the enemies and at the same time has to dodge their attacks to finally reach the final and, in some games, fight the final boss.
 
 
 ![Genre](https://github.com/lakaens/Project-1/blob/master/GUNSMOKE%20GENRE.png)
@@ -35,12 +35,13 @@ The technology used in the arcade machine to play this game is:
 ![Arcade Machine](https://github.com/lakaens/Project-1/blob/master/Arcade%20machine%20gunsmoke.jpg)
 
 
-The original creators of this game is Capcom, founded in 1979, that is a Japanese video game publisher and developer that has a big place in the industry of videogames for titles like Street Fighter or Resident evil and other more.
+The original creator of this game is Capcom, founded in 1979, a Japanese video game publisher and developer that has a big place in the industry of videogames for titles like Street Fighter or Resident evil and more.
 
 ![capcom](https://github.com/lakaens/Project-1/blob/master/capcom.png)
-There were several versions of GunSmoke but the ones that most people have played were the 1985 arcade version and the 1988 NES version. 
 
-The NES version was comercialized in United States and in Europe in 1988 too.
+There were several versions of GunSmoke but the ones that most people have played are the 1985 arcade version and the 1988 NES version. 
+
+The NES version was comercialized in United States and in Europe in 1988.
 
 ![Nes version](https://github.com/lakaens/Project-1/blob/master/Nes.jpg)
 
