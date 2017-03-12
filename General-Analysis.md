@@ -5,7 +5,7 @@ GunSmoke is an overhead scrolling shooter called shoot'em up too. In this type o
 
 (photo of Gun.smoke)
 
-There are similar games like GunSmoke like Commandos, The Lone Ranger, Gun Fighter.
+There are similar games like GunSmoke like Commando, The Lone Ranger, Gun Fighter.
 
 ![Commando](https://github.com/lakaens/Project-1/blob/master/Commando.png)
 
